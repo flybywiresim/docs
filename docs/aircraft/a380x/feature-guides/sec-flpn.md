@@ -20,7 +20,7 @@ In real life, one of the most common use cases for the secondary flight plan is 
 
 Due to the steep initial climb gradient requirements and airspace constraints in the vicinity of the airport, we cannot follow our planned SID out of Runway 30L in the event of an engine failure. Instead, we follow an alternative Engine-Out SID (EOSID) procedure.
 
-To program this in the secondary flight plan, we start by creating a copy of the active flight plan. We start on the SEC INDEX page, and then import our primary flight plan using the IMPORT button. This is one way of This is one way to create a secondary flight plan. Another option is to create one from scratch using the INIT button, or perform a CPNY F-PLN request.
+To access the secondary flight plan, open the SEC F-PLN page using either the KCCU or the MFD flight plan dropdown. From the SEC INDEX page, we can then create a secondary flight plan by importing the active flight plan using the IMPORT button. This is one way to create a secondary flight plan. Alternatively, we can create one from scratch using the INIT button or perform a CPNY F-PLN request.
 
 ![import-sec-flp](../assets/feature-guides/sec-flpn/import-sec-flp.png){loading=lazy}
 
@@ -32,15 +32,17 @@ For our Engine Out SID, we will climb on runway track 299° for 25 NM to our eng
 
 We can now prepare the arrival back into Dubai. We can do this by selecting the PDB01 waypoint, and select NEW DEST. There, we type OMDB and enter it as our new destination. Then, we select an ILS approach to runway 30L. At this point, we have a rough flight plan programmed, and we can review the ND to confirm that it makes sense.
 
-To be fully prepared for our return, we also want to set up the PERF page for the approach into Dubai. To do this, we use the SEC F-PLN key on the MCDU to return to the main secondary flight plan menu. Compared to the first time, we can now access the PERF page. From there, we navigate to the APPR page and enter the weather and approach data for Dubai as we would for a normal approach.
+To be fully prepared for our return, we also want to set up the PERF page for the approach into Dubai. To do this, we use the SEC INDEX key on the KCCU to return to the main secondary flight plan menu. Compared to the first time, we can now access the PERF page. From there, we navigate to the APPR page and enter the weather and approach data for Dubai as we would for a normal approach.
 
 We are now well prepared for a quick return to Dubai, should it be required.
 
 ## Activating the Secondary Flight Plan
 
-We now wish to activate the secondary flight plan to guide us safely and into the holding pattern, while we troubleshoot the issue. Thanks to our preparation, all we have to do is go to the SEC F-PLN page and select ACTIVATE SEC.
+When we need to use the prepared secondary flight plan, we can exchange it with the active flight plan using the `SWAP ACTIVE` option on the SEC F-PLN page.
 
-!!! warning "Activation of the Secondary Flight Plan"
-    The ACTIVATE SEC and SWAP ACTIVE options do not appear unless the active plan and the secondary plan have the same active leg, or the aircraft is in HDG mode. If you do not see the ACTIVATE SEC option, switch to HDG mode. After activating the plan, you can re-engage NAV by performing a direct-to to a suitable waypoint.
+This exchanges the active and secondary flight plans, allowing the previously prepared secondary route to become the active flight plan.
+
+!!! warning "Swapping Flight Plans"
+   The SWAP ACTIVE option does not appear unless the active plan and the secondary plan have the same active leg, or the aircraft is in HDG mode. If you do not see the SWAP ACTIVE option, switch to HDG mode. After activating the plan, you can re-engage NAV by performing a direct-to to a suitable waypoint.
 
 After activating the secondary plan, all prepared entries—including route and performance data—are transferred into the active flight plan. The data that was previously in the active plan is overwritten. In some cases, you may wish to retain the original active plan; in such cases, you can swap between the active and secondary plans using the SWAP ACTIVE option.
