@@ -117,6 +117,11 @@ This will show a message `UPLINK INSERT IN PROG`, indicating that the FMS is loa
 
 Click `INSERT` and all information in the `INIT` page will be automatically filled in. Additionally, the flight plan will be loaded from SimBrief directly into the FMS.
 
+!!! Warning "Runway Starts"
+    After engine start, the `CPNY F-PLN REQUEST` button on the active `INIT` page is disabled. This is intentional. However, the company flight plan can still be requested through the `SEC INIT` page in the secondary flight plan (`SEC F-PLN`).
+
+    For more information, see [Activating the Secondary Flight Plan](sec-flpn.md#activating-the-secondary-flight-plan).
+
 ![FMS INIT RECEIVED CPNY F-PLAN](../assets/feature-guides/simbrief/fms-init-received-cpny-fpln.png){loading=lazy}
 
 !!! note
