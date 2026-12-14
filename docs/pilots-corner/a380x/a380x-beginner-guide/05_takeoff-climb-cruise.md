@@ -23,7 +23,7 @@ the aircraft ready for takeoff.
 For this guide, we assume you started cold & dark at the gate and taxied to the runway holding point as per the previous
 chapters of this beginner guide.
 
-If you did start on the runway, you have to make sure to set up the FMS and APS correctly anyway as otherwise the aircraft
+If you did start on the runway, you have to make sure to set up the FMS and AFS correctly anyway as otherwise the aircraft
 won't work as expected. You can't fly an airliner without a proper setup. 
 
 You can then skip the first part (Lineup) and directly continue reading [Takeoff](#2-takeoff).

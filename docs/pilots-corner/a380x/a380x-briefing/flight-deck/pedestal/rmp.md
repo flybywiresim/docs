@@ -172,8 +172,8 @@ In normal operation:
     ![img_7.png](../../../assets/a380x-briefing/flight-deck/pedestal/rmp-rx.png){loading=lazy align=right}
     
     - Dark and in:
-        - The associated communication mean (i.e. VHF 1(2)(3)) is in reception mode.
-        - When pressed and released in the out position, the reception knob turns off the reception mode.
+        - The associated communication mean (i.e. VHF 1(2)(3)) is not in reception mode.
+        - When pressed and released in the out position, the reception knob turns on the reception mode.
     - Illuminated and out:
         - The associated communication mean (i.e. VHF 1(2)(3)) is in reception mode.
         - When pressed and released in the in position, the reception knob turns off the reception mode.

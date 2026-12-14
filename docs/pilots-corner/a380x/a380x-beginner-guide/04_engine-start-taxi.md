@@ -32,12 +32,19 @@ At this time, we may request for clearance to push and start from ATC.
 
 This guide will cover these chapters:
 
-1. [Before Pushback and Start](#before-pushback-and-start)
-2. [Pushback Clearance and Preparation](#pushback-clearance-and-preparation)
-3. [Pushback](#pushback)
-4. [Engine Start](#engine-start)
-5. [After Engine Start](#after-engine-start)
-6. [Taxi](#taxi)
+- [Engine Start and Taxi](#engine-start-and-taxi)
+  - [Prerequisites](#prerequisites)
+  - [Chapters / Phases](#chapters--phases)
+    - [Before Pushback and Start](#before-pushback-and-start)
+    - [Pushback Clearance and Preparation](#pushback-clearance-and-preparation)
+    - [Pushback](#pushback)
+  - [Engine Start](#engine-start)
+  - [After Engine Start](#after-engine-start)
+  - [Taxi](#taxi)
+    - [Taxi Limitations](#taxi-limitations)
+    - [During Taxi](#during-taxi)
+    - [Crossing a Runway](#crossing-a-runway)
+    - [Airport Signage and Markings](#airport-signage-and-markings)
 
 ---
 
@@ -177,7 +184,7 @@ can proceed with the following steps.
 ??? Note "ENGINE START"
     Any engine can be started first, at the pilot's discretion.
 `WHEN AVAIL: ENGINE IDLE PARAMETERS .......................... CHECK NORMAL`<br/>
-??? note "ENGNIE IDLE PARAMETERS"
+??? note "ENGINE IDLE PARAMETERS"
     The engine idle parameters are displayed on the engine page on the system display. The engine idle parameters should 
     be checked to ensure the engines are starting normally.
 
@@ -332,8 +339,7 @@ For additional information on signs and markings on the ground, please see our [
 
 `TAXI (ETACS) (INOP)............................................AS REQUIRED`<br/>
 ??? note "TAXI (ETACS)"
-    The External and Taxiing Aid Camera System (ETACS) helps the flight crew to navigate the aircraft on the ground by 
-    showing outside video feeds on the lower ECAM display. 
+    The External and Taxiing Aid Camera System (ETACS) helps the flight crew to navigate the aircraft on the ground by showing outside video feeds on the lower ECAM display when the VIDEO button is pressed in the ECAM Control Panel or on the PFD when the TAXI button is pressed in the EFIS Panel.
 
     <span style="color:orange">*This is currently not available or possible to implement in the simulator.*</span>
 
@@ -346,9 +352,8 @@ For additional information on signs and markings on the ground, please see our [
 
 `NOSE LIGHTS ......................................................... TAXI`<br/>
 `RWY TURN OFF & CAMERA ........................................ AS REQUIRED`<br/>
-??? note "RWY TURN OFF & CAMERA"
-    The RWY TURN OFF lights are used to illuminate the taxiway and runway during taxi. The camera is used to help the 
-    flight crew navigate the aircraft on the ground by showing outside video feeds on the lower ECAM display.
+??? note "RWY TURN OFF"
+    The RWY TURN OFF lights are used to illuminate the taxiway and runway during taxi.
 
     <span style="color:orange">*The camera is currently not available or possible to implement in the simulator.*</span>
 `PARKING BRAKE ........................................................ OFF`<br/>
@@ -389,7 +394,7 @@ check while in a turn, as we don't want to come to a complete stop while turning
 
 It is generally recommended that pilots only taxi on taxiways large enough to support the aircraft. Because of how wide
 the wingspan of the A380 is, we need large taxiways available to use. Appropriate taxiways are commonly found at large, 
-international airports, such as EGLL, EDDF, KJFK, CYYV, etc.
+international airports, such as EGLL, EDDF, KJFK, CYYZ, etc.
 
 Example EDDF (EDDM does not have a separate taxi chart for the A380):<br/>
 ![img.png](../assets/beginner-guide/04_engine-start-taxi/chart-eddf-a380-taxi.png)

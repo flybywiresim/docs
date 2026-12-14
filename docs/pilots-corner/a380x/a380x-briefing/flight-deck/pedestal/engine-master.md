@@ -1,9 +1,9 @@
 ---
-title: Thrust and Thrust Reverser Control Levers
-description: The A380 Flight Deck Thrust and Thrust Reverser Control Levers description.
+title: Engine Master Switches
+description: The A380 Flight Deck Engine Master Switches.
 ---
 
-# Thrust and Thrust Reverser Control Levers
+# Engine Master Switches
 
 ---
 
