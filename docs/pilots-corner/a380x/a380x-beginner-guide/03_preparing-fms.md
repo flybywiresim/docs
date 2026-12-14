@@ -47,15 +47,18 @@ Visit [Cockpit Preparation](02_cockpit-preparation.md) to learn more.
 
 This guide will cover the following topics in helping you set up the FMS:
 
-* [Understanding the FMS](#understanding-the-fms)
-    * [Using Keyboard and Mouse](#using-keyboard-and-mouse)
-* [FMS Initialization](#fms-initialization)
-    * [Data & Status](#data--status)
-    * [Init & Flight Plan Initialization](#init--flight-plan-initialization)
-    * [Navaids](#navaids)
-    * [Fuel & Payload](#fuel--payload)
-    * [Performance](#performance)
-* [A380X simBrief Integration](#a380x-simbrief-integration)
+- [Preparing the Flight Management System](#preparing-the-flight-management-system)
+  - [Prerequisites](#prerequisites)
+  - [Chapters / Phases](#chapters--phases)
+  - [Understanding the FMS](#understanding-the-fms)
+    - [Using Keyboard and Mouse](#using-keyboard-and-mouse)
+  - [FMS Initialization](#fms-initialization)
+    - [Data \& Status](#data--status)
+    - [Init \& Flight Plan Initialization](#init--flight-plan-initialization)
+    - [Navaids](#navaids)
+    - [Fuel \& Payload](#fuel--payload)
+    - [Performance](#performance)
+  - [A380X simBrief Integration](#a380x-simbrief-integration)
 
 ## Understanding the FMS
 
@@ -126,7 +129,7 @@ When the FMS first starts, it will show a screen showing the current status of t
 
     This will confirm the flight number in the FMS. It can be used to identify your flight.
 
-    #### From, To and Alternate Airports^^
+    #### From, To and Alternate Airports
 
     * Click the `FROM` field so a blue typing cursor appears in the field.
     * Using your keyboard, type `EDDM` and press the `ENTER` key.
@@ -425,15 +428,13 @@ When the FMS first starts, it will show a screen showing the current status of t
 
     ^^ZFW, BLOCK, ALTN and FINAL/FINRES^^
 
-    These values can be found in the OFP as shown below. Note that ZFW can also be found on the EFB once passengers 
-    start boarding. 
+    These values can be found in the OFP as shown below. Note that ZFW can also be found on the EFB once the number of passengers has been entered in the payload window of the EFB.
 
     ![OFP FUEL VALUES](../assets/beginner-guide/03_preparing-fms/ofp-zfw-altn-finres-block.png){loading=lazy}
 
     ^^ZFW, ZFWCG and PAX^^
 
-    Once boarding has started with the appropriate number of passengers set in the EFB, using the payload window, you 
-    can find the ZFW, ZFWCG and PAX as highlighted below.
+    With the appropriate number of passengers set in the payload window of the EFB, you can find the ZFW, ZFWCG and PAX as highlighted below.
 
     ![EFB PAYLOAD PAGE](../assets/beginner-guide/03_preparing-fms/efb-payload-zfw-zfwcg.png){loading=lazy}
 
@@ -447,10 +448,10 @@ When the FMS first starts, it will show a screen showing the current status of t
     It's important to indicate that in the OFP or EFB, the values are set in Kilograms (KG), where the FMS expects them 
     in Tons (1000 KG). We need to divide the values from the OFP and EFB by a 1000 and round them to one decimal.
 
-    Some of the values might already have some information set, but it is good to verify they are correct, and if not, 
+    Some of the fields might already have a value set, but it is good to verify they are correct, and if not, 
     enter the correct ones.
 
-    * Click on in the input box next to `ZFW` to fill in the value of `341.5` and press `ENTER` to store the value.
+    * Click the input box next to `ZFW` to fill in the value of `341.5` and press `ENTER` to store the value.
     * For the `ZFWCG`, we do the same and enter `35.1`.
     * Next is the `BLOCK` value, where we fill in the block fuel value of `22.6`. 
     * For `TAXI`, we set the value to `1.0`.
@@ -469,7 +470,7 @@ When the FMS first starts, it will show a screen showing the current status of t
 ### Performance
 
 ??? tip "What and Why?"
-    The `PERF` page in holds information about the performance configuration of the aircraft for every phase of the 
+    The `PERF` page in the FMS holds information about the performance configuration of the aircraft for every phase of the 
     flight, starting with the Take Off phase.
 
     The `T.O PERF` (Takeoff Performance) page in the FMS allows pilots to input and verify takeoff-related data to 
@@ -518,19 +519,19 @@ When the FMS first starts, it will show a screen showing the current status of t
     #### Performance Calculator
     
     To fill in the `T.O PERF` page, we will need to calculate the appropriate values. We will use the 
-    [Simbrief Takeoff Performance Calculater](https://dispatch.simbrief.com/tools/search?performance=takeoff){target=new}. 
+    [Simbrief Takeoff Performance Calculator](https://dispatch.simbrief.com/tools/search?performance=takeoff){target=new}. 
     By selecting the proper configuration, we can get good estimations of values that will work.
 
     Using the calculator, we need to fill in several fields:
 
     * Select the correct Aircraft Type (A388 - A380-800) and the correct Variant (D8-FBW - FLYBYWIRE A380X). 
     * Enter the Airport as `EDDM` and select Runway `08L`.
-    * Enter the Takeoff Weight as `363068`, this can be found on the `FUEL&LAD` page after entering all the correct 
+    * Enter the Takeoff Weight as `363068`, this can be found on the `FUEL&LOAD` page after entering all the correct 
       values under `TOW`. A more accurate value can be found on the OFP.
       ![OFP TOW](../assets/beginner-guide/03_preparing-fms/ofp-tow.png){loading=lazy}
-    * Select the Flap Setting as `2`, this will more efficient on the take off and lower our speeds.
+    * Select the Flap Setting as `2`, this will be more efficient on the take off and lower our speeds.
     * Select `TOGA/FLEX` for the Thrust Setting.
-    * For the other values, it is you can keep them as Simbrief populates them. It is good to select "Populate Weather" 
+    * For the other values, you can keep them as Simbrief populates them. It is good to select "Populate Weather" 
       to get the current weather at the airport to get accurate data for when you are flying.
 
     ![SIMBRIEF TO PERF CALCULATOR](../assets/beginner-guide/03_preparing-fms/simbrief-perf-input.png){loading=lazy}
@@ -550,7 +551,7 @@ When the FMS first starts, it will show a screen showing the current status of t
 
     #### Take Off Performance
 
-    To enter these values, we need to go to the `T.O PERF` page by clicking the `T.O PERF` page on the `INIT` page in 
+    To enter these values, we need to go to the `T.O PERF` page by clicking the `T.O PERF` button on the `INIT` page in 
     the FMS. Once the page opens, enter the calculated values from the Simbrief Takeoff Performance calculator (the 
     values calculated for your flight might differ because of different weather situations):
 
@@ -559,7 +560,7 @@ When the FMS first starts, it will show a screen showing the current status of t
     * Set the `V2` speed to `142`.
     * Select `FLEX` and fill in `66` for the temperature.
     * Select `2` for `FLAPS`.
-    * Set `THS FOR` value to `36.0`
+    * Set `THS FOR` value to `35.7`
     * Set `PACKS` to `ON` and `ANTI ICE` to `ENG ONLY` (or as per what the Performance calculator suggests).
     * The `THR RED`, `ACCEL` and `EO ACCEL` altitudes will be set automatically to appropriate values.
     * The `TRANS` Altitude (transition altitude) can be found on the chart for our SID, in case of the `GIVMI6Q` SID, 

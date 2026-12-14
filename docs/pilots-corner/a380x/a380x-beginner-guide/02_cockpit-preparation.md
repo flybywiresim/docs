@@ -109,19 +109,15 @@ After these pre-checks, we can start the aircraft starting with the initial powe
 `ENGINE 1/2/3/4 AGENT 1 and 2 ......................................... OFF`<br/>
 `FIRE TEST .......................................................... PRESS`<br/>
 ??? note "Fire Test Result"
-    Verify that the fire detection systems and extinguishing systems are functional by checking the following items:
+    Verify that the fire detection systems and extinguishing systems are functional by pressing and holding down the test button for some seconds and checking the following items:
 
-    A constant repetitive chime sound, the master warning light flashes on the glareshield, the ECAM displays the engine 
-    fire alert messages (ENG 1(2)(3)(4) FIRE, APU FIRE, MLG BAY FIRE), All engine fire pushbutton and the auxiliary power 
-    unit fire pushbutton displays in red, the squib light of the engine and apu agent pushbuttons are illuminated, the disch 
-    light of the engine and auxiliary power unit agent pushbuttom illuminates and all fire lights on the engine master panel 
-    illuminates.
+    A constant repetitive chime sound, the master warning light (left and right side) flashes on the glareshield, the ECAM displays the engine fire alert messages (ENG 1 FIRE, ENG 2 FIRE, ENG 3 FIRE, ENG 4 FIRE, MLG BAY FIRE, APU FIRE), all engine fire pushbuttons and the auxiliary power unit fire pushbutton display in red, the squib light of the engine and apu agent pushbuttons illuminates, the disch light of the engine and auxiliary power unit agent pushbuttons illuminates and all fire lights on the engine master levers illuminate.
 
 `APU MASTER SWITCH ..................................................... ON`<br/>
 `APU START ............................................................. ON`<br/>
 ??? note "APU Start"
     You can monitor the APU start on the SD APU page which comes up automatically when the APU is started. Once the APU 
-    is running, the APU page will show switch back to the previous page. 
+    is running, the APU page will switch back to the previous page. 
 
     The APU page should look similar to this now:
 
@@ -188,8 +184,16 @@ In the simulator, we are usually alone, so we will do the flow on our own.
 ??? note "ADIRS Alignment"
     It is recommended to align the inertial references as soon as possible. The initialization may take some time.
     It is also recommended to complete a full alignment if this is the first flight of the day, the flight crew has
-    changed, the GPS is not available to all segment in the flights, or that the pilot expects long segments with low
+    changed, the GPS is not available to all segments in the flight, or that the pilot expects long segments with low
     NAVAID coverage. It is recommended to perform a fast alignment for all other flight conditions.
+!!! tip
+    If the IRs are already aligned from a previous flight and a full alignment is not required:
+
+    1. Ensure the aircraft is completely stationary with the parking brake set.
+    2. Turn **IR 1**, **IR 2**, and **IR 3** mode selectors to **OFF** and back to **NAV** within **5 seconds** (in sequence `1`, `2`, `3`).
+    3. Wait approximately 30–60 seconds for the alignment to complete and confirm the updated position on the MFD (`POSITION / IRS`).
+
+    *Note: Leaving an IR mode selector in **OFF** for more than 5 seconds will initiate a full alignment. 
 `EMERGENCY LOCATOR TRANSMITTER (INOP) ............................... ARMED`<br/>
 
 ??? tip "How and Where?"
@@ -277,7 +281,7 @@ In the simulator, we are usually alone, so we will do the flow on our own.
 `INTEGRATED STANDBY INSTRUMENT SYSTEM ............................... CHECK`<br/>
 `LANDING GEAR GRAVITY SYSTEM .......................................... OFF`<br/>
 `CLOCK ...........................................CHECK and SET AS REQUIRED`<br/>
-`ANTI AKID (A-SKID) .................................................... ON`<br/>
+`ANTI SKID (A-SKID) .................................................... ON`<br/>
 
 ??? tip "How and Where?"
     [Flight Deck Overview](../../a380x-briefing/flight-deck){ .md-button }
